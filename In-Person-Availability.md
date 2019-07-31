@@ -24,15 +24,18 @@ Dates marked in bold are days where at least one person plans to be available fo
   Ada's Technical Books and Cafe (https://goo.gl/maps/q3AzxDegTP5YX9jY6)
   * Daniel Hedlund
 
+
 * **Saturday, Sep 10, 11-6pm**
 
   Location TBD
   * Daniel Hedlund
+  * Andrew Buckingham (4pm)
 
 * **Tuesday, Sep 13, 7-9pm**
 
   Espresso Vivace (https://goo.gl/maps/gc5U6KX7qJAjfaGf9)
   * Daniel Hedlund
+  * Andrew Buckingham
 
 * **Saturday, Sep 17, 11-6pm**
 
