@@ -1,5 +1,7 @@
 ## Calendar
 
+Dates marked in bold are days where at least one person plans to be available for in-person collaboration. Scroll down to the agenda view for details about a specific date.
+
 |     | Sun    | Mon    | Tue    | Wed    | Thu    | Fri    | Sat    |
 | --- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | Aug |        |        | **30** | 31     | 1      | 2      | **3**  |
