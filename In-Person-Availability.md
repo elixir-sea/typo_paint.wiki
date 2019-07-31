@@ -37,6 +37,7 @@ Dates marked in bold are days where at least one person plans to be available fo
 * **Saturday, Sep 17, 11-6pm**
 
   Location TBD
+  * Chris Dosé
   * Daniel Hedlund
 
 * **Tuesday, Sep 20, 7-9pm**
