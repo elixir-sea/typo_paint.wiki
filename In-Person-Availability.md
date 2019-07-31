@@ -23,6 +23,7 @@ Dates marked in bold are days where at least one person plans to be available fo
 
   Ada's Technical Books and Cafe (https://goo.gl/maps/q3AzxDegTP5YX9jY6)
   * Daniel Hedlund
+  * Andrew Buckingham (4pm)
 
 
 * **Saturday, Sep 10, 11-6pm**
