@@ -2,7 +2,7 @@
 
 Dates marked in bold are days where at least one person plans to be available for in-person collaboration. Scroll down to the agenda view for details about a specific date.
 
-**Feel free to add yourself as an attendee in the agenda section if you plan to attend.**  If you show up to an event and you can't find the group, please message the `#seattle` room in the elixir-lang slack team.
+**Feel free to add yourself as an attendee in the agenda section if you plan to attend.**  If you show up to a session and you can't find the group, please message the `#seattle` room in the elixir-lang slack team.
 
 |     | Sun    | Mon    | Tue    | Wed    | Thu    | Fri    | Sat    |
 | --- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
