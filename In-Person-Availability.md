@@ -19,32 +19,32 @@ Dates marked in bold are days where at least one person plans to be available fo
 
 ## Upcoming Sessions
 
-* **Saturday, Aug 3, 11-6pm**
+### Saturday, Aug 3, 11-6pm
 
   Ada's Technical Books and Cafe (https://goo.gl/maps/q3AzxDegTP5YX9jY6)
   * Daniel Hedlund
   * Andrew Buckingham (4pm)
 
 
-* **Saturday, Aug 10, 11-6pm**
+### Saturday, Aug 10, 11-6pm
 
   Location TBD
   * Daniel Hedlund
   * Andrew Buckingham (4pm)
 
-* **Tuesday, Aug 13, 7-9pm**
+### Tuesday, Aug 13, 7-9pm
 
   Espresso Vivace (https://goo.gl/maps/gc5U6KX7qJAjfaGf9)
   * Daniel Hedlund
   * Andrew Buckingham
 
-* **Saturday, Aug 17, 11-6pm**
+### Saturday, Aug 17, 11-6pm
 
   Location TBD
   * Chris Dosé
   * Daniel Hedlund
 
-* **Tuesday, Aug 20, 7-9pm**
+### Tuesday, Aug 20, 7-9pm
 
   Elixir Hack Night, location TBD
   * Chris Dosé
@@ -54,7 +54,7 @@ _(more sessions will be added closer to their date)_
 
 ## Past Sessions
 
-* **Tuesday, July 30, 7-9pm**
+### Tuesday, July 30, 7-9pm
 
   Espresso Vivace (https://goo.gl/maps/gc5U6KX7qJAjfaGf9)
   * Chris Dosé
