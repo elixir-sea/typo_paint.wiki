@@ -19,16 +19,9 @@ Dates marked in bold are days where at least one person plans to be available fo
 
 ## Upcoming Sessions
 
-### Saturday, Aug 3, 11-6pm
-
-  Ada's Technical Books and Cafe (https://goo.gl/maps/q3AzxDegTP5YX9jY6)
-  * Daniel Hedlund
-  * Andrew Buckingham (4pm)
-
-
 ### Saturday, Aug 10, 11-6pm
 
-  Location TBD
+  Online (#typo_kart elixir-lang slack)
   * Daniel Hedlund
   * Andrew Buckingham (4pm)
 
@@ -53,6 +46,12 @@ Dates marked in bold are days where at least one person plans to be available fo
 _(more sessions will be added closer to their date)_
 
 ## Past Sessions
+
+### Saturday, Aug 3, 11-6pm
+
+  Ada's Technical Books and Cafe (https://goo.gl/maps/q3AzxDegTP5YX9jY6)
+  * Daniel Hedlund
+  * Andrew Buckingham (4pm)
 
 ### Tuesday, July 30, 7-9pm
 
