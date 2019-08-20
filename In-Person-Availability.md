@@ -42,6 +42,7 @@ Dates marked in bold are days where at least one person plans to be available fo
   Elixir Hack Night, location TBD
   * Chris Dosé
   * Daniel Hedlund
+  * Daniel Searles (squaresurf)
 
 _(more sessions will be added closer to their date)_
 
